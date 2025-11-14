@@ -1,0 +1,67 @@
+name: visit
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+  table_calendar: ^3.1.3
+  cupertino_icons: ^1.0.8
+  intl: ^0.19.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.5.3
+  google_maps_flutter: ^2.12.1
+  location: ^8.0.0
+  url_launcher: ^6.3.1
+  font_awesome_flutter: ^10.8.0
+  dropdown_search: ^6.0.2
+  google_fonts: ^4.0.4
+  flutter_image_compress: ^2.3.0
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  cached_network_image: ^3.3.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Add the assets section to reference the images
+  assets:
+    - assets/phone-call.png
+    - assets/email.png
+    - assets/whatsapp.png
+    - assets/profile.jpg
+    - assets/logs.jpg
+    - assets/call.jpg
+    - assets/visitor.png
+    - assets/property.jpeg
+    - assets/new leads.jpeg
+    - assets/interested clients.jpeg
+    - assets/interior leads.jpeg
+    - assets/housing leads.jpeg
+    - assets/loans lead.jpeg
+    - assets/rental leads.jpeg
+    - assets/daily appointments.jpeg
+    - assets/commercial.jpeg
+    - assets/individual.jpeg
+    - assets/open plot.jpeg
+    - assets/upload.jpeg
+    - assets/view.jpeg
+    - assets/visit.jpeg
+
+  # Add the fonts section and reference the Whatsapp.ttf font here
+  
